@@ -2,7 +2,7 @@
   "title": "Deep learning enables direct HLA typing from immunopeptidomics data",
   "description": "Training pipeline notebooks for immunotype, a deep learning ensemble model for HLA class I typing from immunopeptidomics data.",
   "upload_type": "software",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "creators": [
     {
       "name": "Pilz, Matteo",
